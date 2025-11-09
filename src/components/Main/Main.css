@@ -1,0 +1,51 @@
+.main__container{
+    width: 100vw;
+    height: max-content;
+    display: flex;
+    flex-direction: column;
+    row-gap: 2rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.form__container{
+    width: 60%;
+    height: 6vh;
+    margin-top: 2rem;
+}
+
+.input{
+    width: 70%;
+    height: 100%;
+    border-radius: 6px;
+    border: 1px solid #D1D5DB;
+    padding: 0px .5rem;
+    margin-right: .9rem;
+}
+
+.submit__button{
+    border: none;
+    width: 25%;
+    height: 100%;
+    border-radius:6px ;
+    background-color: #141413;
+    color: #FAFAF8;
+    font-size: .8rem;
+    line-height: 20px;
+    font-weight: 500;
+}
+
+@media screen and (max-width:500px) {
+    .form__container{
+        width: 90%;
+    }
+
+    .input{
+        width: 65%;
+    }
+
+    .submit__button{
+        width: 30%;
+
+    }
+}

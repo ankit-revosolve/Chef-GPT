@@ -1,0 +1,11 @@
+.recipe__container {
+    width: 60%;
+}
+
+
+@media screen and (max-width:500px) {
+    .recipe__container{
+        width: 90%;
+    }
+
+}
