@@ -1,16 +1,82 @@
-# React + Vite
+# 💼 Chef GPT AI Recipe Generator  — React Solo Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is part of the [Scrimba React Course](https://scrimba.com/learn-react-c0e) Solo Project Challenge.  
+The goal was to create a **Recipe Generator** using AI  — complete with contact links, social media icons, and responsive design.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🎯 Challenge Overview
 
-## React Compiler
+**Challenge Given (from Scrimba):**
+Create a React App that takes Ingredients and generates a recipe:
+- Handling **user input** with React state
+- Making **API requests** to a model (AI) that generates text
+- Rendering formatted **markdown** responses
+- Managing asynchronous data and loading states
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**My Completed Project:**
+I recreated the challenge using **React components**, **ChatGPT API**, and **responsive CSS** with variables for colors, typography, and layout.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🖼️ Project Preview
+
+### 🎨 Challenge Design (from Scrimba)
+>
+![Scrimba Challenge Preview](./src/assets/challenge_preview.png)
+
+### 💻 My Completed Version
+> (Website view)
+![My Digital Business Card](./src/assets/webView1.png)
+
+> (Website view)
+![My Digital Business Card](./src/assets/webView2.png)
+
+> (Website view)
+![My Digital Business Card](./src/assets/webView3.png)
+
+> (Responsive view)
+![My Digital Business Card](./src/assets/responsiveView.png)
+
+---
+
+## ⚙️ Technologies Used
+
+- **React.js (Vite)**
+- **CSS3 with variables & media queries**
+- **ChatGPT API**
+- **Responsive design principles**
+- **Flexbox layout**
+
+---
+
+## 🧠 What I Learned
+
+- How to use **ChatGPT API** to generate recipes with input ingredients.
+- States and Props.  
+- Form Handling with new React 19  
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone this repository
+```bash
+git clone https://github.com/ankit-revosolve/Chef-GPT.git
+cd digital-business-card
+```
+### 2. Install dependencies
+```bash
+npm install
+```
+
+### 3. Add API key in .env
+```bash
+cp .env.example .env
+```
+
+### 4. Run the project
+```bash
+npm run dev
+```
+Your app will be live at http://localhost:5173/ (if using Vite).
